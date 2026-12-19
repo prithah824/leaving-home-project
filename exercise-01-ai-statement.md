@@ -11,13 +11,13 @@ Template of Module 2, filled in. This statement is my plan at the start of the c
 
 | AI tool (and model, if known) | Phase | Task | Level in the Learning Agreement |
 |---|---|---|---|
-| Claude (Anthropic), [model name] | Find | Asking AI where to look for data and for background information | Allowed: I verify each source before I cite it |
-| Claude (Anthropic), [model name] | Clean | Asking AI to explain an error, or how a tool works | Encouraged |
-| Claude (Anthropic), [model name] | Clean | Asking AI to suggest cleaning steps or spreadsheet formulas | Allowed: I check the result on the data, before and after |
-| Claude (Anthropic), [model name] | Analyze | Asking AI to propose alternative questions or indicators to compare | Encouraged: the final choice is mine, and I justify it |
-| Claude (Anthropic), [model name] | Visualize | Asking AI to propose chart types and to critique my finished charts | Encouraged: I measure contrast myself |
-| Claude (Anthropic), [model name] | Present | Correcting the grammar of texts that I wrote | Encouraged |
-| Claude (Anthropic), [model name] | Present | Asking AI to help structure my texts and templates | Allowed: I read them again and verify every claim |
+| Claude (Anthropic), Claude Opus 5.5 | Find | Asking AI where to look for data and for background information | Allowed: I verify each source before I cite it |
+| Claude (Anthropic), Claude Opus 5.5 | Clean | Asking AI to explain an error, or how a tool works | Encouraged |
+| Claude (Anthropic), Claude Opus 5.5 | Clean | Asking AI to suggest cleaning steps or spreadsheet formulas | Allowed: I check the result on the data, before and after |
+| Claude (Anthropic), Claude Opus 5.5 | Analyze | Asking AI to propose alternative questions or indicators to compare | Encouraged: the final choice is mine, and I justify it |
+| Claude (Anthropic), Claude Opus 5.5 | Visualize | Asking AI to propose chart types and to critique my finished charts | Encouraged: I measure contrast myself |
+| Claude (Anthropic), Claude Opus 5.5 | Present | Correcting the grammar of texts that I wrote | Encouraged |
+| Claude (Anthropic), Claude Opus 5.5 | Present | Asking AI to help structure my texts and templates | Allowed: I read them again and verify every claim |
 
 I do not plan to give my dataset to an AI service, to let AI clean or recode the data, to use numbers computed by AI, or to let AI interpret my results.
 
@@ -41,6 +41,6 @@ No comments.
 ## Date and version
 
 - Name: [your name]
-- Date: [date]
+- Date: 19 December 2026
 - Version of the Learning Agreement that I read: Version 1, December 2026
-- Link to my repository: [link]
+- Link to my repository: https://github.com/prithah824/leaving-home-project
