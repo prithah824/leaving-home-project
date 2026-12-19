@@ -40,7 +40,8 @@ No comments.
 
 ## Date and version
 
-- Name: [your name]
+- Name: Pritha Halder
 - Date: 19 December 2026
 - Version of the Learning Agreement that I read: Version 1, December 2026
 - Link to my repository: https://github.com/prithah824/leaving-home-project
+
