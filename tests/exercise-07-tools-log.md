@@ -6,13 +6,21 @@ Data: Eurostat, yth_demo_030 (CC BY 4.0)
 
 Tools tested: **Datawrapper** (free) for charts 1, 2 and 3, and **Google Sheets** for chart 4.
 
-File names in "Result" refer to the folders `charts/` and `accessibility/` of this repository.
+File names in "Result" refer to the folders `charts/`, `accessibility/` and `sketches/` of this repository.
 
 ---
 
 ## Before uploading: Datawrapper privacy
 
 Before uploading: I read the Datawrapper privacy policy (datawrapper.de/privacy, 23 Dec 2026). Datawrapper stores user data on Amazon AWS servers in Frankfurt (EU), but published charts are stored in USA-Virginia, so a published chart leaves the EU. My data are public Eurostat aggregates, with no personal data, so this is not a problem for my project.
+
+---
+
+## Paper sketch
+
+| Date | Tool | What I tried | Result (file or link) | Kept or dropped, and why |
+|---|---|---|---|---|
+| 31 Dec 2026 | Pencil and paper | Sketch of my four charts (sorted bars, map, grouped bars, line chart). I did not sketch before using the tools; I made this sketch afterwards to check the layout of my four charts. | sketches/paper-sketch.jpeg | Kept as a record |
 
 ---
 
